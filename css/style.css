@@ -187,7 +187,7 @@ a:hover {
 
     z-index: 10;
 
-    color: #EAE0D5;   
+    color: #F5F5F5;   
     font-size: 1rem;
     font-weight: 100; 
 
@@ -204,7 +204,7 @@ a:hover {
 }
 
 .nav-link {
-    color: #EAE0D5;
+    color: #F5F5F5;
 
     text-decoration: none;
 
@@ -623,7 +623,7 @@ a:hover {
 
 .info-column p {
 
-    color: #EAE0D5;
+    color: #F5F5F5;
 
     font-size: 1rem;
 
@@ -1404,32 +1404,32 @@ body.dark-mode .main-nav .nav-link:hover {
 
 .info-panel .info-column a,
 .info-panel .copy-email {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel #copyMessage {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel .info-column a:hover,
 .info-panel .copy-email:hover {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
     opacity: 0.7;
 }
 
 
 .info-panel .nav-link {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel .nav-link:hover {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
     opacity: 0.7;
 }
 
 .info-panel .copy-email,
 .info-panel .info-column a {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 /* ===== INFO PANEL — ALWAYS LIGHT TEXT ===== */
@@ -1440,25 +1440,25 @@ body.dark-mode .main-nav .nav-link:hover {
 .info-panel .copy-email,
 .info-panel .info-column a,
 .info-panel #copyMessage {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 body.dark-mode .info-panel .nav-link {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 body.dark-mode .info-panel .info-title {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 body.dark-mode .info-panel .info-column p,
 body.dark-mode .info-panel .info-column a,
 body.dark-mode .info-panel .copy-email {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 body.dark-mode #infoPanel nav.main-nav a.nav-link {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 
