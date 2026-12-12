@@ -198,7 +198,7 @@ a:hover {
 }
 
 .nav-link {
-    color: #EAE0D5;
+    color: #F5F5F5;
 
     text-decoration: none;
 
@@ -892,7 +892,7 @@ body{
 
 body.dark-mode .diagram-figure .image-caption{
 
-    color:#EAE0D5;
+    color:#F5F5F5;
 
 }
 /* ========================================= */
@@ -1040,7 +1040,7 @@ body.dark-mode.white-hero .hero-title,
 body.dark-mode.white-hero .project-section,
 body.dark-mode.white-hero .project-name{
 
-    color:#EAE0D5 !important;
+    color:#F5F5F5 !important;
 
 }
 
@@ -1347,31 +1347,31 @@ body.dark-mode .main-nav .nav-link:hover {
 
 .info-panel .info-column a,
 .info-panel .copy-email {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel #copyMessage {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel .info-column a:hover,
 .info-panel .copy-email:hover {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
     opacity: 0.7;
 }
 
 .info-panel .nav-link {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 .info-panel .nav-link:hover {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
     opacity: 0.7;
 }
 
 .info-panel .copy-email,
 .info-panel .info-column a {
-    color: #EAE0D5 !important;
+    color: #F5F5F5 !important;
 }
 
 
